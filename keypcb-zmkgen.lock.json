@@ -1,0 +1,45 @@
+{
+  "generator": "keypcb-zmkgen 0.3.6",
+  "profile": "dya",
+  "pointing_driver": "cormoran",
+  "modules": [
+    "rgbled_widget"
+  ],
+  "params": {
+    "automouse.timeout_ms": 700,
+    "ble.interval_max_ms": 7.5,
+    "ble.interval_min_ms": 7.5,
+    "dya.connection": true,
+    "dya.devtool": false,
+    "dya.diagnostics": true,
+    "dya.keymap": true,
+    "dya.revisions": "pinned",
+    "dya.settings": true,
+    "dya.trackball": true,
+    "encoder.scroll_value": 120,
+    "encoder.steps": 48,
+    "encoder.tap_ms": 20,
+    "encoder.triggers_per_rotation": 24,
+    "identity.keyboard_name": "Cygnus-X",
+    "keys.mt_flavor": "balanced",
+    "keys.quick_tap_ms": 0,
+    "led.battery_critical": 10,
+    "led.battery_high": 30,
+    "led.show_layer_colors": true,
+    "pointing.cpi": 1000,
+    "pointing.rotation": 180,
+    "scroll.divisor": 64,
+    "sensor.rest1_sample_ms": 20,
+    "sensor.run_downshift_ms": 3264
+  },
+  "dya": {
+    "tabs": [
+      "keymap",
+      "trackball",
+      "connection",
+      "settings",
+      "diagnostics"
+    ],
+    "revisions": "pinned 2026-12-15"
+  }
+}
